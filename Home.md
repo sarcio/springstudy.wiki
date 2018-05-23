@@ -12,6 +12,7 @@
 ## 4. Batch
    - [스프링 배치(SpringBatch)](https://sarc.io/index.php/development/1129)
    - [자바를 통해 주기적으로 일을 시키려면?](https://sarc.io/index.php/development/841)
+   - [Spring Batch와 Partitioning using partitioner ](https://sarc.io/index.php/development/991)
 
 ## 5. 다국어
    - [스프링 다국어 처리](https://sarc.io/index.php/development/832)

@@ -1,5 +1,6 @@
 ## 1. 개요
    - [POJO(Plain Old Java Object)](https://sarc.io/index.php/development/809)
+   - [Spring Framework의 IoC, 그리고 DL/DI에 대한 이야기](https://sarc.io/index.php/development/828)
    - [Eclipse에서 Spring Project 생성](https://sarc.io/index.php/development/1255)
    - [Spring Project에 Controller 추가하기](https://sarc.io/index.php/development/1256)
 
@@ -9,6 +10,7 @@
 ## 3. Annotation
    - [MVC 관련 controller annotation](https://sarc.io/index.php/development/851)
    - [@RequestMapping 어노테이션에 대하여](https://sarc.io/index.php/development/1139)
+   - [@pathvariable 어노테이션](https://sarc.io/index.php/development/1145)
 
 ## 4. Transaction
    - [트랜잭션 전파](https://sarc.io/index.php/development/854)
